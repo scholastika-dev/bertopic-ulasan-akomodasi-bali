@@ -1,4 +1,5 @@
 # bertopic-ulasan-akomodasi-bali
+
 # Pemodelan Topik Ulasan Wisatawan pada Akomodasi di Bali Menggunakan BERTopic untuk Mengidentifikasi Aspek Utama Hospitalitas
 
 ## Deskripsi Penelitian
@@ -21,12 +22,16 @@ Penelitian menggunakan dataset Bali Hotel Reviews Dataset Version 2 yang diperol
 - **License:** Creative Commons Attribution 4.0 International (CC BY 4.0)
 - **License URL:** https://creativecommons.org/licenses/by/4.0/
 - **Modification:** Dataset digunakan sebagai data mentah dan diproses lebih lanjut untuk penelitian.
+- **Public Dataset File:** `Raw/Bali_Hotel_Review_Public.csv`
+- **Privacy:** Kolom `UserID` tidak disertakan dalam salinan dataset yang dipublikasikan di repository ini.
 
 ## Struktur Repository
 
 ```text
+bertopic-ulasan-akomodasi-bali/
+│
 ├── Raw/
-│   └── Bali Hotel Review.csv
+│   └── Bali_Hotel_Review_Public.csv
 │
 ├── Process/
 │   ├── bali_hotel_reviews_preprocessed.csv
@@ -42,8 +47,19 @@ Penelitian menggunakan dataset Bali Hotel Reviews Dataset Version 2 yang diperol
 │
 ├── Readme/
 │
+├── Proposal/
+│   └── Draft_Proposal_BAB_III_Scholastika.pdf
+│
 └── README.md
 ```
+
+## Proposal Penelitian
+
+Folder `Proposal` digunakan untuk menyimpan dokumen proposal penelitian yang berkaitan dengan proses penyusunan tugas akhir.
+
+Dokumen yang tersedia:
+
+- `Draft_Proposal_BAB_III_Scholastika.pdf`: Draft BAB III yang berisi metodologi penelitian dan perancangan tahapan penelitian.
 
 ## Metodologi Penelitian
 
@@ -83,16 +99,20 @@ Penelitian ini menggunakan beberapa teknologi dan library berikut:
 
 ## Hasil Pemodelan
 
-Hasil pemodelan BERTopic disimpan dalam folder `Process`, yang terdiri dari:
+Hasil pemodelan BERTopic direncanakan disimpan dalam folder `Process`, yang terdiri dari:
 
 - `bertopic_topic_information.csv`: Informasi topik, jumlah dokumen, dan representasi kata setiap topik.
 - `bertopic_document_topic_results.csv`: Hasil pengelompokan setiap ulasan ke dalam topik.
 
-Evaluasi awal pemodelan mencakup Topic Coherence (C_V), Topic Diversity, dan persentase outlier.
+Evaluasi pemodelan mencakup Topic Coherence (C_V), Topic Diversity, dan persentase outlier.
 
 ## Referensi
 
 Referensi penelitian yang digunakan dalam penyusunan penelitian ini disimpan dalam folder `Reference`.
+
+## Pengelolaan Repository
+
+Repository ini digunakan untuk mendokumentasikan dan mengelola seluruh tahapan penelitian, mulai dari penyimpanan dataset mentah, preprocessing, pemodelan BERTopic, dokumentasi hasil penelitian, hingga penyimpanan referensi dan proposal.
 
 ---
 
